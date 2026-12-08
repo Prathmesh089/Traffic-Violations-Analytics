@@ -1,0 +1,7 @@
+Vehicle_Type,cases,avg_fine,avg_speed_diff
+Scooter,699,2531.0,10.3
+Truck,689,2528.0,7.9
+Bike,684,2555.0,9.8
+Auto Rickshaw,663,2471.0,11.0
+Bus,649,2550.0,9.5
+Car,616,2545.0,9.4

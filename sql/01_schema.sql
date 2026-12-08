@@ -1,0 +1,58 @@
+DROP TABLE IF EXISTS violations;
+
+CREATE TABLE violations (
+    Violation_ID                TEXT PRIMARY KEY,
+    Violation_Type              TEXT NOT NULL,
+    Fine_Amount                 INTEGER NOT NULL CHECK (Fine_Amount > 0),
+    Location                    TEXT NOT NULL,
+    Date                        TEXT NOT NULL,
+    Time                        TEXT NOT NULL,
+    Vehicle_Type                TEXT NOT NULL,
+    Vehicle_Color               TEXT,
+    Vehicle_Model_Year          INTEGER,
+    Registration_State          TEXT,
+    Driver_Age                  INTEGER CHECK (Driver_Age BETWEEN 16 AND 100),
+    Driver_Gender               TEXT,
+    License_Type                TEXT,
+    Penalty_Points              INTEGER,
+    Weather_Condition           TEXT,
+    Road_Condition              TEXT,
+    Officer_ID                  TEXT,
+    Issuing_Agency              TEXT,
+    License_Validity            TEXT,
+    Number_of_Passengers        INTEGER,
+    Helmet_Worn                 TEXT,
+    Seatbelt_Worn               TEXT,
+    Traffic_Light_Status        TEXT,
+    Speed_Limit                 INTEGER,
+    Recorded_Speed              INTEGER,
+    Alcohol_Level               REAL,
+    Breathalyzer_Result         TEXT,
+    Towed                       TEXT,
+    Fine_Paid                   TEXT,
+    Payment_Method              TEXT,
+    Court_Appearance_Required   TEXT,
+    Previous_Violations         INTEGER,
+    Hour                        INTEGER,
+    Time_Period                 TEXT,
+    Day                         TEXT,
+    Month                       TEXT,
+    Year                        INTEGER,
+    Age_Group                   TEXT,
+    Speed_Diff                  INTEGER,
+    Over_Speeding               INTEGER,
+    Repeat_Offender             INTEGER,
+    Vehicle_Age                 INTEGER,
+    Is_Future_Dated              INTEGER,
+    Payment_Status_Consistent    INTEGER,
+    Breathalyzer_Consistent      INTEGER,
+    Vehicle_Model_Year_Valid     INTEGER,
+    Driver_Age_Valid             INTEGER,
+    Data_Quality_Issue_Count     INTEGER,
+    Needs_Data_Quality_Review    INTEGER
+);
+
+CREATE INDEX idx_violations_type     ON violations (Violation_Type);
+CREATE INDEX idx_violations_location ON violations (Location);
+CREATE INDEX idx_violations_date     ON violations (Date);
+CREATE INDEX idx_violations_vehicle  ON violations (Vehicle_Type);

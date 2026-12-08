@@ -1,0 +1,5 @@
+question,test,p_value,significant_at_5pct
+Violation type vs vehicle type,Chi-square,0.8717215435872491,False
+Mean fine across violation types,One-way ANOVA,0.46967067901431847,False
+Day vs night split,Binomial test,0.13306581074992438,False
+Fine paid vs issuing agency,Chi-square,0.5649460647604496,False

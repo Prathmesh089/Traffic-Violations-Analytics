@@ -1,0 +1,7 @@
+Vehicle_Type,Violation_Type,cases
+Auto Rickshaw,Drunk Driving,85
+Bike,Wrong Parking,84
+Bus,No Seatbelt,87
+Car,Driving Without License,81
+Scooter,No Helmet,98
+Truck,Drunk Driving,87

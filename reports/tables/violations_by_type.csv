@@ -1,0 +1,10 @@
+Violation_Type,cases,share_pct,avg_fine,total_fine
+Drunk Driving,488,12.2,2617.0,1277302
+No Helmet,463,11.58,2505.0,1159607
+Wrong Parking,454,11.35,2439.0,1107185
+Driving Without License,451,11.28,2585.0,1165765
+Over-speeding,448,11.2,2458.0,1101195
+Signal Jumping,446,11.15,2503.0,1116155
+No Seatbelt,440,11.0,2570.0,1130823
+Using Mobile Phone,411,10.28,2488.0,1022764
+Overloading,399,9.98,2603.0,1038489

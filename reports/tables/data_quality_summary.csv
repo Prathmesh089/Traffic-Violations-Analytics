@@ -1,0 +1,14 @@
+check_name,issue_count,note
+Total records,4000,Rows loaded into violations
+Duplicate Violation_ID,0,Should be 0
+Records dated in the future,2562,Dates run past today: dataset looks synthetic
+Negative breathalyzer but alcohol >= 0.08,1139,Result contradicts alcohol level
+Positive breathalyzer but alcohol < 0.03,58,Result contradicts alcohol level
+Fine paid = Yes but payment method = Not Paid,482,Payment fields contradict each other
+Fine paid = No but payment method recorded,1520,Payment fields contradict each other
+Helmet Not Applicable for Bike/Scooter,443,Helmet field should apply to two-wheelers
+Helmet recorded for Car/Bus/Truck,1280,Helmet field should not apply
+Recorded speed above twice the limit,777,Possible measurement error
+Vehicle model year after violation year,0,Impossible vehicle age
+Driver age outside 18-100,0,Review age values outside expected range
+Records requiring quality review,3095,At least one source-data anomaly flag is set

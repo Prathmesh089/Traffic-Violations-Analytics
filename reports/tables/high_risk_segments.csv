@@ -1,0 +1,13 @@
+Vehicle_Type,Time_Period,cases,avg_fine,speeding_pct,repeat_pct
+Truck,Day,370,2554.0,55.1,81.6
+Scooter,Day,352,2564.0,61.6,83.0
+Scooter,Night,347,2496.0,64.0,84.7
+Auto Rickshaw,Night,345,2412.0,60.3,85.5
+Bike,Day,344,2580.0,56.7,84.9
+Bike,Night,340,2529.0,60.3,80.9
+Car,Day,333,2495.0,59.5,83.2
+Bus,Day,331,2618.0,55.0,82.8
+Truck,Night,319,2498.0,56.4,83.1
+Auto Rickshaw,Day,318,2536.0,61.3,79.9
+Bus,Night,318,2479.0,59.7,81.4
+Car,Night,283,2605.0,58.3,83.4

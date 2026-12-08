@@ -1,0 +1,26 @@
+Weather_Condition,Road_Condition,cases
+Rainy,Dry,186
+Dust Storm,Slippery,180
+Cloudy,Slippery,175
+Clear,Under Construction,174
+Dust Storm,Dry,165
+Rainy,Under Construction,164
+Cloudy,Dry,163
+Cloudy,Under Construction,163
+Clear,Wet,162
+Dust Storm,Under Construction,161
+Foggy,Slippery,161
+Foggy,Wet,161
+Rainy,Slippery,160
+Foggy,Under Construction,159
+Clear,Potholes,157
+Clear,Slippery,157
+Cloudy,Potholes,157
+Rainy,Wet,156
+Rainy,Potholes,151
+Cloudy,Wet,149
+Clear,Dry,148
+Dust Storm,Potholes,148
+Foggy,Dry,148
+Foggy,Potholes,148
+Dust Storm,Wet,147

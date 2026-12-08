@@ -1,0 +1,6 @@
+field,distinct_values
+Violation_Type,9
+Location,8
+Vehicle_Type,6
+Issuing_Agency,4
+Payment_Method,4

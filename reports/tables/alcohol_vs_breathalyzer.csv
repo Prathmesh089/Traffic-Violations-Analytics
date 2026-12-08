@@ -1,0 +1,4 @@
+Breathalyzer_Result,cases,avg_alcohol,high_alcohol_cases
+Negative,1340,0.251,1139
+Not Conducted,1346,0.252,1161
+Positive,1314,0.251,1123
