@@ -1,10 +1,21 @@
 # Traffic Violations Analytics
 
-**An end-to-end data analytics portfolio project using Python, SQL, Excel and Power BI-ready reporting.**
+**End-to-End Data Analytics Project | Python • SQL • Excel • Power BI**
 
-This project analyzes 4,000 traffic-violation records and demonstrates a reproducible workflow: data profiling, cleaning, quality checks, feature engineering, SQL analysis, statistical testing, visual reporting and an exploratory classification experiment.
+An end-to-end analytics project exploring 4,000 traffic-violation records through data cleaning, SQL-based business analysis, statistical testing, machine-learning evaluation and report preparation.
 
-> **Important data limitation:** The supplied dataset appears synthetic. It contains dates extending to 2033 and internal inconsistencies in payment and breathalyzer fields. All findings below describe this dataset only; they must not be interpreted as actual Indian traffic statistics or used for operational decisions.
+### Key Deliverables
+
+- Python-based data cleaning and analysis pipeline
+- SQL database with 17 business analysis queries
+- Excel dashboard and data-quality report
+- 20 analytical visualizations
+- Power BI-ready datasets and DAX measures
+- Statistical tests and classification model comparison
+
+**Technical Skills:** Python, Pandas, NumPy, SQL, SQLite, Excel, Power BI, Matplotlib, Seaborn, SciPy and Scikit-learn.
+
+> **Dataset limitation:** The supplied dataset appears synthetic and contains inconsistencies. Findings describe this dataset only; they must not be interpreted as actual Indian traffic statistics or used for operational decisions.
 
 ## Project snapshot
 
