@@ -194,3 +194,9 @@ The pipeline regenerates the cleaned CSV, SQLite database, SQL result tables, ch
 GitHub: [Prathmesh089](https://github.com/Prathmesh089)
 
 Project repository: [Traffic-Violations-Analytics](https://github.com/Prathmesh089/Traffic-Violations-Analytics)
+
+## Power BI Dashboard
+
+The interactive Power BI dashboard provides insights into traffic violations, fine amounts, payment methods, and violation locations.
+
+![Traffic Violations Power BI Dashboard](reports/figures/Traffic_Violations_Dashboard.png)
